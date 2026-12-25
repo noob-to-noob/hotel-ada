@@ -1,0 +1,644 @@
+[
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('es',{weekday:'long',month:'long',day:'numeric'})",
+  "jillclimb": "Thursday, January 1",
+  "node": "jueves, 1 de enero"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('ru',{weekday:'long',month:'long',day:'numeric'})",
+  "jillclimb": "Thursday, January 1",
+  "node": "четверг, 1 января"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('pt',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "janeiro quinta-feira"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('pl',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "styczeń czwartek"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('tr',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "Ocak Perşembe"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('nl',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "januari donderdag"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('sv',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "januari torsdag"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('el',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "Ιανουαρίου Πέμπτη"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('vi',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "Tháng 1 Thứ Năm"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('id',{weekday:'long',month:'long'})",
+  "jillclimb": "Thursday, January",
+  "node": "Januari Kamis"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('it',{weekday:'long',month:'long'})",
+  "jillclimb": "giovedì gennaio",
+  "node": "gennaio giovedì"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('ko',{weekday:'long',month:'long'})",
+  "jillclimb": "1월 목요일",
+  "node": "1월 목요일"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('en-GB')",
+  "jillclimb": "1/1/1970",
+  "node": "01/01/1970"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('en-US')",
+  "jillclimb": "1/1/1970",
+  "node": "1/1/1970"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('en-CA')",
+  "jillclimb": "1/1/1970",
+  "node": "1970-01-01"
+ },
+ {
+  "group": "dates",
+  "code": "new Date('2026-12-25').getDay()",
+  "jillclimb": "5",
+  "node": "5"
+ },
+ {
+  "group": "dates",
+  "code": "String(new Date('2026-02-31T00:00:00Z').getTime())",
+  "jillclimb": "1772496000000",
+  "node": "1772496000000"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(Date.UTC(2026,1,31)).toISOString()",
+  "jillclimb": "2026-03-03T00:00:00.000Z",
+  "node": "2026-03-03T00:00:00.000Z"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(Date.UTC(2028,1,29)).toISOString().slice(0,10)",
+  "jillclimb": "2028-02-29",
+  "node": "2028-02-29"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleTimeString('en-US',{timeZone:'Asia/Tokyo'})",
+  "jillclimb": "9:00:00 AM",
+  "node": "9:00:00 AM"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleTimeString('en-US',{timeZone:'America/New_York'})",
+  "jillclimb": "7:00:00 PM",
+  "node": "7:00:00 PM"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('en-u-ca-hebrew')",
+  "jillclimb": "23 Tevet 5730",
+  "node": "23 Tevet 5730"
+ },
+ {
+  "group": "dates",
+  "code": "new Date(0).toLocaleDateString('en-u-ca-chinese')",
+  "jillclimb": "11/24/1969",
+  "node": "11/24/1969"
+ },
+ {
+  "group": "dates",
+  "code": "new Intl.DateTimeFormat('en',{month:'short',day:'numeric'}).formatRange(new Date(0),new Date(864e5*3))",
+  "jillclimb": "Jan 1 – 4",
+  "node": "Jan 1 – 4"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(1234.5)",
+  "jillclimb": "€1,234.50",
+  "node": "1 234,50 €"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB'}).format(1234.5)",
+  "jillclimb": "RUB 1,234.50",
+  "node": "1 234,50 ₽"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('ja-JP',{style:'currency',currency:'JPY'}).format(1234)",
+  "jillclimb": "￥1,234",
+  "node": "￥1,234"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(1234.5)",
+  "jillclimb": "$1,234.50",
+  "node": "$1,234.50"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('pl-PL',{style:'currency',currency:'PLN'}).format(1234.5)",
+  "jillclimb": "1234,50 zł",
+  "node": "1234,50 zł"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(1234567)",
+  "jillclimb": "₹12,34,567.00",
+  "node": "₹12,34,567.00"
+ },
+ {
+  "group": "money",
+  "code": "new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(1234.5)",
+  "jillclimb": "R$ 1.234,50",
+  "node": "R$ 1.234,50"
+ },
+ {
+  "group": "numbers",
+  "code": "new Intl.NumberFormat('en',{notation:'compact'}).format(1234567)",
+  "jillclimb": "1.2M",
+  "node": "1.2M"
+ },
+ {
+  "group": "numbers",
+  "code": "new Intl.NumberFormat('es',{notation:'compact'}).format(1234567)",
+  "jillclimb": "1,2 M",
+  "node": "1,2 M"
+ },
+ {
+  "group": "numbers",
+  "code": "new Intl.NumberFormat('de',{style:'percent'}).format(.256)",
+  "jillclimb": "26 %",
+  "node": "26 %"
+ },
+ {
+  "group": "numbers",
+  "code": "new Intl.NumberFormat('en',{style:'unit',unit:'kilometer-per-hour'}).format(90)",
+  "jillclimb": "90 km/h",
+  "node": "90 km/h"
+ },
+ {
+  "group": "numbers",
+  "code": "0.1+0.2",
+  "jillclimb": "0.30000000000000004",
+  "node": "0.30000000000000004"
+ },
+ {
+  "group": "numbers",
+  "code": "(1/3).toFixed(10)",
+  "jillclimb": "0.3333333333",
+  "node": "0.3333333333"
+ },
+ {
+  "group": "numbers",
+  "code": "(2n**100n).toString()",
+  "jillclimb": "1267650600228229401496703205376",
+  "node": "1267650600228229401496703205376"
+ },
+ {
+  "group": "numbers",
+  "code": "(255).toString(2)",
+  "jillclimb": "11111111",
+  "node": "11111111"
+ },
+ {
+  "group": "numbers",
+  "code": "(123456789).toString(36)",
+  "jillclimb": "21i3v9",
+  "node": "21i3v9"
+ },
+ {
+  "group": "numbers",
+  "code": "parseInt('42px')+' '+Number('42px')",
+  "jillclimb": "42 NaN",
+  "node": "42 NaN"
+ },
+ {
+  "group": "numbers",
+  "code": "Math.sin(1)",
+  "jillclimb": "0.8414709848078965",
+  "node": "0.8414709848078965"
+ },
+ {
+  "group": "numbers",
+  "code": "Math.cbrt(2)",
+  "jillclimb": "1.2599210498948732",
+  "node": "1.2599210498948732"
+ },
+ {
+  "group": "numbers",
+  "code": "Math.pow(2,0.5)",
+  "jillclimb": "1.4142135623730951",
+  "node": "1.4142135623730951"
+ },
+ {
+  "group": "numbers",
+  "code": "Math.exp(1)",
+  "jillclimb": "2.718281828459045",
+  "node": "2.718281828459045"
+ },
+ {
+  "group": "numbers",
+  "code": "Math.tan(1.5)",
+  "jillclimb": "14.10141994717172",
+  "node": "14.101419947171719"
+ },
+ {
+  "group": "numbers",
+  "code": "Math.hypot(1,2,3)",
+  "jillclimb": "3.7416573867739413",
+  "node": "3.741657386773941"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.RelativeTimeFormat('en',{numeric:'auto'}).format(-1,'day')",
+  "jillclimb": "yesterday",
+  "node": "yesterday"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.RelativeTimeFormat('es',{numeric:'auto'}).format(-1,'day')",
+  "jillclimb": "ayer",
+  "node": "ayer"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.RelativeTimeFormat('ru',{numeric:'auto'}).format(-1,'day')",
+  "jillclimb": "yesterday",
+  "node": "вчера"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.ListFormat('en').format(['a','b','c'])",
+  "jillclimb": "a, b, and c",
+  "node": "a, b, and c"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.ListFormat('es').format(['a','b','c'])",
+  "jillclimb": "a, b y c",
+  "node": "a, b y c"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.ListFormat('ru').format(['a','b','c'])",
+  "jillclimb": "a, b, and c",
+  "node": "a, b и c"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.DisplayNames('en',{type:'region'}).of('FR')",
+  "jillclimb": "France",
+  "node": "France"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.DisplayNames('es',{type:'region'}).of('DE')",
+  "jillclimb": "Alemania",
+  "node": "Alemania"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.DisplayNames('ru',{type:'region'}).of('FR')",
+  "jillclimb": "France",
+  "node": "Франция"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.DisplayNames('de',{type:'language'}).of('ru')",
+  "jillclimb": "Russian",
+  "node": "Russisch"
+ },
+ {
+  "group": "words",
+  "code": "new Intl.PluralRules('en',{type:'ordinal'}).select(2)",
+  "jillclimb": "two",
+  "node": "two"
+ },
+ {
+  "group": "words",
+  "code": "['z','a','ö','å'].sort(new Intl.Collator('sv').compare).join('')",
+  "jillclimb": "azåö",
+  "node": "azåö"
+ },
+ {
+  "group": "words",
+  "code": "['f10','f9','f1'].sort(new Intl.Collator('en',{numeric:true}).compare).join()",
+  "jillclimb": "f1,f9,f10",
+  "node": "f1,f9,f10"
+ },
+ {
+  "group": "text",
+  "code": "'👨‍👩‍👧'.length",
+  "jillclimb": "8",
+  "node": "8"
+ },
+ {
+  "group": "text",
+  "code": "[...new Intl.Segmenter('en',{granularity:'grapheme'}).segment('👨‍👩‍👧a')].length",
+  "jillclimb": "2",
+  "node": "2"
+ },
+ {
+  "group": "text",
+  "code": "[...new Intl.Segmenter('zh',{granularity:'word'}).segment('我喜欢猫')].map(s=>s.segment).join('|')",
+  "jillclimb": "我|喜|欢|猫",
+  "node": "我|喜欢|猫"
+ },
+ {
+  "group": "text",
+  "code": "[...new Intl.Segmenter('th',{granularity:'word'}).segment('ฉันรักแมว')].map(s=>s.segment).join('|')",
+  "jillclimb": "ฉั|น|รั|ก|แ|ม|ว",
+  "node": "ฉัน|รัก|แมว"
+ },
+ {
+  "group": "text",
+  "code": "'straße'.toUpperCase()",
+  "jillclimb": "STRASSE",
+  "node": "STRASSE"
+ },
+ {
+  "group": "text",
+  "code": "'i'.toLocaleUpperCase('tr')",
+  "jillclimb": "İ",
+  "node": "İ"
+ },
+ {
+  "group": "text",
+  "code": "'привет ёж'.toUpperCase()",
+  "jillclimb": "ПРИВЕТ ЁЖ",
+  "node": "ПРИВЕТ ЁЖ"
+ },
+ {
+  "group": "text",
+  "code": "[...'привет'].reverse().join('')",
+  "jillclimb": "тевирп",
+  "node": "тевирп"
+ },
+ {
+  "group": "text",
+  "code": "'é'.normalize('NFD').length",
+  "jillclimb": "2",
+  "node": "2"
+ },
+ {
+  "group": "text",
+  "code": "'a-b-c'.replaceAll('-','+')",
+  "jillclimb": "a+b+c",
+  "node": "a+b+c"
+ },
+ {
+  "group": "text",
+  "code": "'2026-12-25'.match(/(?<y>\\d+)-(?<m>\\d+)/).groups.y",
+  "jillclimb": "2026",
+  "node": "2026"
+ },
+ {
+  "group": "text",
+  "code": "'€42'.match(/(?<=€)\\d+/)[0]",
+  "jillclimb": "42",
+  "node": "42"
+ },
+ {
+  "group": "text",
+  "code": "'hi😀'.match(/\\p{Emoji_Presentation}/u)[0]",
+  "jillclimb": "😀",
+  "node": "😀"
+ },
+ {
+  "group": "text",
+  "code": "'Мир peace'.match(/\\p{Script=Cyrillic}+/u)[0]",
+  "jillclimb": "Мир",
+  "node": "Мир"
+ },
+ {
+  "group": "jokes",
+  "code": "[]+{}",
+  "jillclimb": "[object Object]",
+  "node": "[object Object]"
+ },
+ {
+  "group": "jokes",
+  "code": "('b'+'a'+ +'a'+'a').toLowerCase()",
+  "jillclimb": "banana",
+  "node": "banana"
+ },
+ {
+  "group": "jokes",
+  "code": "typeof null",
+  "jillclimb": "object",
+  "node": "object"
+ },
+ {
+  "group": "jokes",
+  "code": "NaN===NaN",
+  "jillclimb": "false",
+  "node": "false"
+ },
+ {
+  "group": "jokes",
+  "code": "3>2>1",
+  "jillclimb": "false",
+  "node": "false"
+ },
+ {
+  "group": "jokes",
+  "code": "Math.max()<Math.min()",
+  "jillclimb": "true",
+  "node": "true"
+ },
+ {
+  "group": "jokes",
+  "code": "[10,9,1].sort().join()",
+  "jillclimb": "1,10,9",
+  "node": "1,10,9"
+ },
+ {
+  "group": "jokes",
+  "code": "['1','2','3'].map(parseInt).join()",
+  "jillclimb": "1,NaN,NaN",
+  "node": "1,NaN,NaN"
+ },
+ {
+  "group": "jokes",
+  "code": "'5'-3+'5'",
+  "jillclimb": "25",
+  "node": "25"
+ },
+ {
+  "group": "jokes",
+  "code": "0.1*3",
+  "jillclimb": "0.30000000000000004",
+  "node": "0.30000000000000004"
+ },
+ {
+  "group": "new features",
+  "code": "JSON.stringify(Object.groupBy([1,2,3],x=>x%2?'odd':'even'))",
+  "jillclimb": "{\"odd\":[1,3],\"even\":[2]}",
+  "node": "{\"odd\":[1,3],\"even\":[2]}"
+ },
+ {
+  "group": "new features",
+  "code": "[...new Set([1,2,3]).intersection(new Set([2,3,4]))].join()",
+  "jillclimb": "2,3",
+  "node": "2,3"
+ },
+ {
+  "group": "new features",
+  "code": "String(typeof Temporal!=='undefined'&&Temporal.PlainDate.from('2026-12-25').add({days:7}))",
+  "jillclimb": "2027-01-01",
+  "node": "false"
+ },
+ {
+  "group": "new features",
+  "code": "[3,1,2].toSorted().join()",
+  "jillclimb": "1,2,3",
+  "node": "1,2,3"
+ },
+ {
+  "group": "new features",
+  "code": "[1,2,3,4].values().filter(x=>x%2).toArray().join()",
+  "jillclimb": "1,3",
+  "node": "1,3"
+ },
+ {
+  "group": "errors",
+  "code": "foo",
+  "jillclimb": "!ReferenceError: ",
+  "node": "!ReferenceError: foo is not defined"
+ },
+ {
+  "group": "errors",
+  "code": "undefined.x",
+  "jillclimb": "!TypeError: ",
+  "node": "!TypeError: Cannot read properties of undefined (reading 'x')"
+ },
+ {
+  "group": "errors",
+  "code": "({}).go()",
+  "jillclimb": "!TypeError: expected a function",
+  "node": "!TypeError: {}.go is not a function"
+ },
+ {
+  "group": "errors",
+  "code": "(()=>{const a=1;a=2})()",
+  "jillclimb": "!TypeError: cannot reassign an immutable binding",
+  "node": "!TypeError: Assignment to constant variable."
+ },
+ {
+  "group": "errors",
+  "code": "JSON.parse('{bad}')",
+  "jillclimb": "!SyntaxError: invalid JSON at byte 2",
+  "node": "!SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+ },
+ {
+  "group": "errors",
+  "code": "new Date(NaN).toISOString()",
+  "jillclimb": "!RangeError: ",
+  "node": "!RangeError: Invalid time value"
+ },
+ {
+  "group": "errors",
+  "code": "new Array(-1)",
+  "jillclimb": "!RangeError: ",
+  "node": "!RangeError: Invalid array length"
+ },
+ {
+  "group": "errors",
+  "code": "new RegExp('(')",
+  "jillclimb": "!SyntaxError: unterminated RegExp group",
+  "node": "!SyntaxError: Invalid regular expression: /(/: Unterminated group"
+ },
+ {
+  "group": "errors",
+  "code": "(()=>{const a={};a.a=a;return JSON.stringify(a)})()",
+  "jillclimb": "!TypeError: JSON.stringify: cyclic object",
+  "node": "!TypeError: Converting circular structure to JSON\n    --> starting at object with constructor 'Object'\n    --- property 'a' closes the circle"
+ },
+ {
+  "group": "errors",
+  "code": "1n+1",
+  "jillclimb": "!TypeError: cannot mix BigInt and Number",
+  "node": "!TypeError: Cannot mix BigInt and other types, use explicit conversions"
+ },
+ {
+  "group": "errors",
+  "code": "Symbol('x')+''",
+  "jillclimb": "!TypeError: ",
+  "node": "!TypeError: Cannot convert a Symbol value to a string"
+ },
+ {
+  "group": "errors",
+  "code": "(()=>{class A{};A()})()",
+  "jillclimb": "!TypeError: ",
+  "node": "!TypeError: Class constructor A cannot be invoked without 'new'"
+ },
+ {
+  "group": "small programs",
+  "code": "(function add(a,b){return a+b}).toString()",
+  "jillclimb": "function add(a,b){return a+b}",
+  "node": "function add(a,b){return a+b}"
+ },
+ {
+  "group": "small programs",
+  "code": "(class A{}).toString()",
+  "jillclimb": "class A{}",
+  "node": "class A{}"
+ },
+ {
+  "group": "small programs",
+  "code": "Array.from({length:15},(_,i)=>(++i%3?'':'Fizz')+(i%5?'':'Buzz')||i).join()",
+  "jillclimb": "1,2,Fizz,4,Buzz,Fizz,7,8,Fizz,Buzz,11,Fizz,13,14,FizzBuzz",
+  "node": "1,2,Fizz,4,Buzz,Fizz,7,8,Fizz,Buzz,11,Fizz,13,14,FizzBuzz"
+ },
+ {
+  "group": "small programs",
+  "code": "(()=>{let a=0n,b=1n;for(let i=0;i<90;i++)[a,b]=[b,a+b];return String(a)})()",
+  "jillclimb": "2880067194370816120",
+  "node": "2880067194370816120"
+ },
+ {
+  "group": "small programs",
+  "code": "(()=>{let n=0;(function h(k){if(k){h(k-1);n++;h(k-1)}})(10);return n})()",
+  "jillclimb": "1023",
+  "node": "1023"
+ },
+ {
+  "group": "small programs",
+  "code": "(()=>{let c=0;(function q(r,a,b,d){if(r==6){c++;return}for(let i=0;i<6;i++)if(!a[i]&&!b[r+i]&&!d[r-i+6]){a[i]=b[r+i]=d[r-i+6]=1;q(r+1,a,b,d);a[i]=b[r+i]=d[r-i+6]=0}})(0,[],[],[]);return c})()",
+  "jillclimb": "4",
+  "node": "4"
+ }
+]
